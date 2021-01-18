@@ -21,3 +21,7 @@ An automatic dispensing sanitizer machine is a device that dispenses a controlle
 
 ## MECHANISMS
 When washing hands,the user's hand are placed under the nozzle and before the sensor.The activated sensor will further activate a pump that dispenses a premeasured amount of liquid solution from the nozzle.
+
+
+
+![flowchart](https://media.cheggcdn.com/media/745/7457b432-294c-4d8f-ad52-13d1948ca05f/phpBitnid.png)
