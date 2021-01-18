@@ -1,7 +1,7 @@
 # AUTOMATIC SEMISOLID DISPENSING MACHINE
 
 ### SANITIZER
-An automatic dispensing sanitizer machine is a device that dispenses a controlled amount of liquid solution.They function is to conserve the amount of liquid solution used and steam infectious disease.
+An automatic dispensing sanitizer machine is a device that dispenses a controlled amount of liquid solution.The function is to conserve the amount of liquid solution used and prevent from infectious disease.
 
 ![Sanitizer](https://content.instructables.com/ORIG/FPU/FK7C/KFGTTOWI/FPUFK7CKFGTTOWI.jpg?auto=webp&frame=1&fit=bounds&md=eff47eee537eeddbaf3d7f070ca51f3e)
 
@@ -20,7 +20,7 @@ An automatic dispensing sanitizer machine is a device that dispenses a controlle
 
 
 ## MECHANISMS
-When washing hands,the user's hand are placed under the nozzle and before the sensor.The activated sensor will further activate a pump that dispenses a premeasured amount of liquid solution from the nozzle.
+When washing hands the user's hand are placed under the nozzle and kept before the sensor.The activated sensor will further activate a pump that dispenses a premeasured amount of liquid solution from the nozzle.
 
 
 
