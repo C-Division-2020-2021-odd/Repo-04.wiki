@@ -5,3 +5,4 @@
 
 |SI.No|Question|Answer|Objective/Function/Constraint|
 |-----|--------|------|---|
+|1||Should the machine be automatic or manual?||The machine should be automatic||Objective|
