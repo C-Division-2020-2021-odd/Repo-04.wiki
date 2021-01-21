@@ -11,8 +11,8 @@ An automatic dispensing sanitizer machine is a device that dispenses a controlle
 ![sanitizer2](https://i.ytimg.com/vi/KeD1qq0-_uM/maxresdefault.jpg)
 
 ## APPLICATION
-1. Washrooms
 1. Malls
+1. Washrooms
 1. Hospitals
 1. Offices
 1. Laboratories
