@@ -33,3 +33,14 @@
 |03|Dimensions 2 cubic ft.|
 |04|Weight of machine within 3kgs.|
 |05|It must be made up of non-toxic material.|
+
+## Establish Functions
+|SI.No|Function|
+|-|-|
+|01|Notification|
+|02|Detect the thing|
+|03|Hygienic|
+|04|Detection of quantity|
+
+## Problem definition
+Design a semi-automatic ketchup dispensing machine, which is able to do accurate and hygienic ketchup process, it should be portable and user-friendly. Machine must not exceed the volume of 2 cubic feet, budget to build should not exceed Rs. 4000 and it should work for 5 hours continuously. Machine should indicate the user after 85% of ketchup used.(Detect the quantity of liquid in the bottle)
