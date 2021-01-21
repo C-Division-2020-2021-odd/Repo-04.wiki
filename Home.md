@@ -6,3 +6,12 @@
 |SI.No|Question|Answer|Objective/Function/Constraint|
 |-----|--------|------|---|
 |1|Should the machine be automatic or manual?|The machine should be automatic|Objective|
+|2|Should the machine be user friendly?|Yes|Objective|
+|3|Machine should be fixed or portable?|The machine should be portable|Objective|
+|4|What should be the maximum weight of machine?|Less than 3kgs|Constraint|
+|5|Is there any requirements for the machine for its accuracy?|Yes,it should dispense only ketchup|Constraint|
+|6|What other features are expected?|It should have a indicator to signal process completion,It must be clean and hygienic|Function|
+|7|What should be the size of machine?|Dimensions:2ft X 2ft X 2ft|Constraint|
+|8|Where we can place it?|It can easily mounted on wall|Objective|
+|9|What should be the quantity of machine?|1kg|Constraint|
+|10|How much the machine can cost?|Less than 4000rupees|Constraint|
