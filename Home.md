@@ -15,3 +15,21 @@
 |8|Where we can place it?|It can easily mounted on wall|Objective|
 |9|What should be the quantity of machine?|1kg|Constraint|
 |10|How much the machine can cost?|Less than 4000rupees|Constraint|
+
+## Identifying Client's Objectives
+|SI.No|Objectives|
+|-----|----------|
+|01|Machine should be automatic.|
+|02|Machine should be user-friendly.|
+|03|Machine should be portable.|
+|04|Machine should be waterproof.|
+|06|Machine should be hygienic.|
+
+## Identify Constraints
+|SI.No|Constraints|
+|-----|-----------|
+|01|Budget=less than 4000rupees.|
+|02|Quantity equal to 1kg.
+|03|Dimensions 2 cubic ft.|
+|04|Weight of machine within 3kgs.|
+|05|It must be made up of non-toxic material.|
