@@ -43,4 +43,4 @@
 |04|Detection of quantity|
 
 ## Problem definition
-Design a semi-automatic ketchup dispensing machine, which is able to do accurate and hygienic ketchup process, it should be portable and user-friendly. Machine must not exceed the volume of 2 cubic feet, budget to build should not exceed Rs. 4000 and it should work for 5 hours continuously. Machine should indicate the user after 85% of ketchup used.(Detect the quantity of liquid in the bottle)
+Design a semi-automatic ketchup dispensing machine, which is able to do accurate and hygienic ketchup process, it should be portable and user-friendly. Machine must not exceed the volume of 2 cubic feet, budget to build should not exceed Rs. 4000 and it should work for 5 hours continuously. Machine should indicate the user after 85% of ketchup used.(Detect the quantity of ketchup)
