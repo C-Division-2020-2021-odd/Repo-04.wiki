@@ -15,3 +15,4 @@
 |10|two way tape|10cm|
 |11|feviquick|6|
 # BATTERY SIZING AND MOTOR SIZING
+![BATTERY AND MOTOR SIZING](https://github.com/C-Division-2020-2021-odd/Repo-04/blob/main/WhatsApp%20Image%202021-03-25%20at%207.44.06%20PM.jpeg)
