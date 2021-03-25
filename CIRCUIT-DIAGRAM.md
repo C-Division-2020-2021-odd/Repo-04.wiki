@@ -14,3 +14,4 @@
 |9|female to female|10|
 |10|two way tape|10cm|
 |11|feviquick|6|
+# BATTERY SIZING AND MOTOR SIZING
